@@ -1,4 +1,4 @@
-# This workflow builds a Docker image for each pull request and deploys it as a preview environment using Launchpad. When a pull request is closed, the corresponding preview environment is cleaned up.
+# This workflow test builds a Docker image for each pull request and deploys it as a preview environment using Launchpad. When a pull request is closed, the corresponding preview environment is cleaned up.
 name: Build and Deploy Preview
 
 on:
