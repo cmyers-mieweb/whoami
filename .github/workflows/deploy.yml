@@ -1,3 +1,4 @@
+# This workflow test builds a Docker image for each pull request and deploys it as a preview environment using Launchpad. When a pull request is closed, the corresponding preview environment is cleaned up.
 name: Build and Deploy Preview
 
 on:
@@ -46,8 +47,8 @@ jobs:
 
       - uses: mieweb/launchpad@main
         with:
-          api_key: ${{ secrets.LAUNCHPAD_API_KEY }}
-          api_url: ${{ secrets.LAUNCHPAD_API_URL }}
+          api_key: ${{ secrets.API_KEY }}
+          api_url: ${{ secrets.API_URL }}
           template_name: ${{ env.REGISTRY }}/${{ github.repository }}:pr-${{ github.event.pull_request.number }}
 
   cleanup-preview:
