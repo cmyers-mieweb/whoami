@@ -44,7 +44,6 @@ jobs:
     steps:
       - uses: actions/checkout@v4
          
-      # This commit will test the new branch launchpad to see if the commit issue resolves
       - uses: mieweb/launchpad@cmyers_issue13
         with:
           api_key: ${{ secrets.API_KEY }}
